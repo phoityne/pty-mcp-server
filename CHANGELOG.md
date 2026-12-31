@@ -1,5 +1,9 @@
 # Revision history for pty-mcp-server
 
+## 0.2.3.0 -- 2027-01-01
+
+* Added append file tool.
+
 ## 0.2.2.0 -- 2026-07-05
 
 * Changed the method for retrieving command execution results.
